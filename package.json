@@ -1,0 +1,13 @@
+{
+  "name": "prac5",
+  "version": "1.0.0",
+  "description": "Practical 5: MongoDB Integration and Schema Design with Mongoose",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}
